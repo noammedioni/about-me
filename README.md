@@ -30,5 +30,6 @@ IDA, Ghidra, Wireshark, x64dbg, VS Code, Visual Studio, Linux
 
 </details>
 
-When I'm not programming, I play the guitar 🎸 and keyboard 🎹, and I surf 🏄🏽‍♂️<br>
+When I'm not programming, I play the guitar 🎸 and keyboard 🎹 and I surf 🏄🏽‍♂️<br>
+
 Feel free to take a brief look at my projects. 😉
