@@ -1,55 +1,34 @@
-<h3>About Me 👤</h3>
+<h1 align="center">Hi, I'm Noam Medioni</h1>
 
-<p>
-  Hi, I'm Noam, a proud
-  <img align="center" height="20" width="20"
-       src="https://em-content.zobj.net/source/apple/155/flag-for-israel_1f1ee-1f1f1.png" />
-  who enjoys programming.
-</p>
+I'm a low-level programmer and a computer science enthusiast since childhood.<br>
+I enjoy hard challenges and I'm always up for the next one.
 
-<p>
-  Currently working on low-level projects.
-</p>
+<h3 align="left">Education</h3>
 
-<ul>
-  <li>
-    Game translator at
-    <a href="https://teamkipod.carrd.co/" target="_blank">Team Kipod</a>
-  </li>
-  <li>Hobbyist programmer</li>
-</ul>
+My professional education consists of Magshimim, Nitzanim, SunSpark and Mamram programs,
+where I studied programming, networking and computer science fundamentals.<br>
+Alongside them, I have spent a lot of time learning on my own at home.<br>
+Over the years, I've grown especially fond of coding and abstractions.<br>
+Wanting to share what I've learned, I am now a tutor at Magshimim.
 
-<h3 align="left">Languages and Tools</h3>
+<details>
+<summary><b>Skills</b></summary>
 
-<p align="left">
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40" height="40"/>
-  </a>
-  <a href="https://github.com/puppeteer/puppeteer" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/pptrdev/pptrdev-official.svg" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40"/>
-  </a>
-  <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" height="40"/>
-  </a>
-</p>
+<details>
+<summary>Languages</summary>
+
+C/C++, Java, C#, Python, x86_64 ASM
+
+</details>
+
+<details>
+<summary>Tools</summary>
+
+IDA, Ghidra, Wireshark, x64dbg, VS Code, Visual Studio, Linux
+
+</details>
+
+</details>
+
+When I'm not programming, I play the guitar 🎸 and keyboard 🎹, and I surf 🏄🏽‍♂️<br>
+Feel free to take a brief look at my projects. 😉
